@@ -1,13 +1,81 @@
-body {
+*{
+  padding: 0;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background: black;
+}
+.twitter{
+  width: 400px;
+  height: 900px;
+  border: 1px solid white;
+
+}
+.page-1{
+  width: 220px;
+  height: 60px;
+  gap: 7px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+
+.twitter-icon{
+  width: 260px;
+  height: 60px;
+  border-radius: 20px;
+  margin-top: 1.88rem;
+  margin-left: 5rem;
+  color: #fff;
+  gap: 46px;
+  /* border: 1px solid white; */
+  display: flex;
+  justify-content: start;
+  align-items: center;
 }
+.twitter-icon li{
+  font-size: 2rem;
+  margin-bottom: -5px;
+  list-style: none;
+  background-color: rgba(0, 0, 0, 0.82);
+}
+.twitter-icon:hover{
+  border: 1px solid rgb(239, 235, 235);
+  border-radius: 20px;
+  background-color: rgba(10, 6, 6, 0.681);
+}
+
+/* .nav{
+  width: 260px;
+  height: 60px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 20px;
+  background-color: blue;
+  color: #fff;
+}
+
+button{
+  width: 150px;
+  height: 60px;
+  margin-left: 5rem;
+  color: #fff;
+  border: 1px solid white;
+}
+button:hover{
+  background-color: white;
+  border-radius: 20px;
+
+}
+.b1{
+  width: 400px;
+  height: 444px;
+  background-color: blueviolet;
+
+} */
+ .dot{
+  color: #fff;
+  font-size: larger;
+ }
